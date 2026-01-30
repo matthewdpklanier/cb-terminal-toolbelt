@@ -1,0 +1,2 @@
+# git
+alias gl="git log -a --decorate --graph --oneline"

@@ -1,0 +1,4 @@
+PLT_ROOT=$(pwd)
+ln -s $PLT_ROOT/terminal/bash/bash_aliases ~/.bash_aliases; . ~/.bash_aliases
+ln -s $PLT_ROOT/terminal/git/gitconfig ~/.gitconfig
+ln -s $PLT_ROOT/terminal/vim/vimrc ~/.vimrc
