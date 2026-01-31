@@ -1,1 +1,6 @@
-sudo apt-get install -y lsof
+sudo apt-get install -y lsof build-essential
+
+# deps listed in order they were added, maybe some duplication
+
+## lsof -- lsof command
+## build-essential -- make, and commonly used build tools
